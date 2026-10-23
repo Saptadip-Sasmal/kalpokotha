@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact us — Kalpokotha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- twinkling night sky (same stars.js as the journey page) -->
+<canvas id="sky"></canvas>
+
+<main class="page">
+
+  <!-- 1. Sentence + rotating globe (drawn by contact.js from worldmap.js) -->
+  <section class="hero">
+    <h1>We will connect<br>all people.</h1>
+    <div class="globebox">
+      <canvas id="globe" role="img" aria-label="Rotating globe with country borders"></canvas>
+    </div>
+  </section>
+
+  <!-- 2. Contact card (UI only, see the submit handler in contact.js) -->
+  <section class="contact">
+    <p class="eyebrow">Contact us</p>
+
+    <form class="card" id="contactForm">
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="Phone number" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="summary">Summary</label>
+        <textarea id="summary" name="summary" rows="5" placeholder="Tell us a little about your idea" required></textarea>
+      </div>
+
+      <!-- hidden trap for spam bots: real people never see or fill this -->
+      <div class="hp" aria-hidden="true">
+        <label for="website">Website</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button class="submit" id="submitBtn" type="submit">Submit</button>
+
+      <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- 3. White line + back button -->
+  <hr class="rule">
+
+  <div class="back-wrap">
+    <a class="back" href="index.html">← Back to home</a>
+  </div>
+
+</main>
+
+<script src="stars.js"></script>
+<script src="worldmap.js"></script>
+<!-- EmailJS browser SDK (v4) -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

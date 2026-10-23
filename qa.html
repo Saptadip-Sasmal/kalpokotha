@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favourite QA — Kalpokotha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="qa.css">
+</head>
+<body>
+
+<!-- twinkling night sky (same stars.js as the journey page) -->
+<canvas id="sky"></canvas>
+
+<main class="page">
+
+  <!-- 1. World map with country names (drawn by qa.js from worldmap.js) -->
+  <section class="hero">
+    <div class="mapbox">
+      <canvas id="map" role="img" aria-label="World map with country names"></canvas>
+    </div>
+  </section>
+
+  <!-- 2. Favourite QA cards (edit the QA list at the bottom of qa.js) -->
+  <section class="qa">
+    <h2>Favourite QA</h2>
+    <div class="qa-grid" id="qaGrid"></div>
+  </section>
+
+  <!-- 3. Back button -->
+  <div class="back-wrap">
+    <a class="back" href="index.html">← Back to home</a>
+  </div>
+
+</main>
+
+<script src="stars.js"></script>
+<script src="worldmap.js"></script>
+<script src="qa.js"></script>
+</body>
+</html>

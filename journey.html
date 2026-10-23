@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our journey — Kalpokotha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="journey.css">
+</head>
+<body>
+
+  <!-- twinkling night sky (stars.js) -->
+  <canvas id="sky"></canvas>
+
+  <main class="page">
+
+    <!-- 1. Big sentence -->
+    <section class="intro">
+      <p class="eyebrow">Our journey</p>
+      <h1>If you have discipline, dedication and a dream, you will succeed.</h1>
+    </section>
+
+    <!-- 2. Two moving rows of cartoon names -->
+    <section class="toons">
+      <div class="row"><div class="lane rtl" id="toonsA"></div></div>
+      <div class="row"><div class="lane ltr" id="toonsB"></div></div>
+    </section>
+
+    <!-- 3. Timeline: centre line, cards alternate right / left -->
+    <section class="story">
+      <p class="eyebrow center">Milestones</p>
+      <h2>A Journey Through Failure to Success</h2>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- 4. Back button -->
+    <div class="back-wrap">
+      <a class="back" href="index.html">← Back to home</a>
+    </div>
+
+  </main>
+
+  <script src="stars.js"></script>
+  <script src="journey.js"></script>
+</body>
+</html>

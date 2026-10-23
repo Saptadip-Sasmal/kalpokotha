@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us — Kalpokotha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Mea+Culpa&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <!-- Sydney line-art scene (drawn by scene.js) -->
+  <canvas id="scene"></canvas>
+
+  <main class="page">
+
+    <header class="top">
+      <p class="eyebrow">About us</p>
+      <h1>Driven by purpose.<br>Defined by people.</h1>
+    </header>
+
+    <!-- Glass card -->
+    <section class="card">
+      <div class="sign">Kalpokotha</div>
+
+      <p>Kalpokotha was founded by a small group of animators and developers who believed that good stories deserve to be told well. Our journey began with a few hand-drawn sketches, one shared laptop and a lot of late nights, with a simple dream: to bring our own cartoons and characters to life.</p>
+
+      <p>After years of failures and repeated setbacks, we finally found a new direction in 2024. Inspired by every small win along the way, we grew into a tiny studio of artists, animators and engineers who love turning ideas into moving pictures, comics and games.</p>
+
+      <p>We started Kalpokotha to be different: no shortcuts, no unnecessary layers, just passionate people who care about every frame. Working with us feels like adding a few more hands to your own creative team, and we are only just getting started.</p>
+    </section>
+
+    <!-- Two moving rows of quotes -->
+    <section class="voices">
+      <p class="eyebrow center">Inspiration</p>
+      <h2>Engineers who inspire us</h2>
+
+      <div class="row" aria-label="Quotes from famous engineers">
+        <div class="lane rtl" id="rowA"></div>
+      </div>
+      <div class="row">
+        <div class="lane ltr" id="rowB"></div>
+      </div>
+    </section>
+
+    <div class="back-wrap">
+      <a class="back" href="index.html">← Back to home</a>
+    </div>
+
+  </main>
+
+  <script src="scene.js"></script>
+  <script src="people.js"></script>
+</body>
+</html>
