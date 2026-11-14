@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Audience — Kalpokotha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="audience.css">
+</head>
+<body>
+
+<!-- twinkling night sky (same stars.js as the journey page) -->
+<canvas id="sky"></canvas>
+
+<main class="page">
+
+  <!-- 1. Ten animation quotes: row 1 moves right -> left, row 2 moves left -> right -->
+  <section class="voices" aria-label="Quotes about animation">
+    <div class="row"><div class="lane rtl" id="rowA"></div></div>
+    <div class="row"><div class="lane ltr" id="rowB"></div></div>
+  </section>
+
+  <!-- 2. Countries that watch our videos (shapes drawn by audience.js from worldmap.js) -->
+  <section class="audience">
+    <h2>Our Audience</h2>
+    <p class="lead">Countries where our videos are watched</p>
+    <div class="grid" id="countryGrid"></div>
+  </section>
+
+  <!-- 3. Back button -->
+  <div class="back-wrap">
+    <a class="back" href="index.html">← Back to home</a>
+  </div>
+
+</main>
+
+<script src="stars.js"></script>
+<script src="worldmap.js"></script>
+<script src="audience.js"></script>
+</body>
+</html>
